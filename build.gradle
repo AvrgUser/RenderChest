@@ -65,7 +65,6 @@ processResources {
 		version: project.version,
 		loader_version: project.loader_version,
 		fabric_api_version: project.fabric_api_version,
-		minecraft_version: project.minecraft_version
 	]
 	inputs.properties modMetadataProperties
 
